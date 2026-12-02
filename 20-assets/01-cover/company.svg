@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="48" viewBox="0 0 160 48" role="img" aria-label="Firmenlogo">
+  <rect width="160" height="48" rx="8" fill="#243447"/>
+  <circle cx="28" cy="24" r="10" fill="#e8eef3"/>
+  <rect x="48" y="16" width="88" height="6" rx="3" fill="#e8eef3"/>
+  <rect x="48" y="28" width="64" height="6" rx="3" fill="#8eacbf"/>
+</svg>
